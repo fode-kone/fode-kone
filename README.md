@@ -6,7 +6,9 @@ Chez IT World, j’ai développé et déployé un site e-commerce en PHP et MySQ
 
 ## Cinq projets à essayer
 
-Chaque dépôt propose une démonstration autonome. Télécharger le fichier `index.html` du projet et l’ouvrir dans un navigateur. Les exemples utilisent des simulations ou des données fictives.
+[**Lancer les cinq démos et l’atelier SQL en ligne ↗**](https://fode-kone.github.io/)
+
+Chaque démo fonctionne aussi hors ligne. Il suffit de télécharger le fichier `index.html` du dépôt et de l’ouvrir dans un navigateur. Les exemples utilisent des simulations ou des données fictives.
 
 | Projet | Question explorée | Outils |
 | --- | --- | --- |
@@ -16,4 +18,5 @@ Chaque dépôt propose une démonstration autonome. Télécharger le fichier `in
 | [TalentMatch](https://github.com/fode-kone/TalentMatch) | Quelles compétences expliquent le classement d’une offre ? | Python, HTTP, SQLite |
 | [Commerce360](https://github.com/fode-kone/Commerce360) | Quelles références faut-il réapprovisionner en priorité ? | JavaScript, SVG, séries temporelles |
 
-[Portfolio et atelier SQL](https://github.com/fode-kone/fode-kone.github.io) · Toulouse, France
+[Code du portfolio](https://github.com/fode-kone/fode-kone.github.io) · Toulouse, France
+
