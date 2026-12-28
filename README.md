@@ -4,19 +4,19 @@
 
 Chez IT World, j’ai développé et déployé un site e-commerce en PHP et MySQL. J’y ai notamment relié le catalogue à deux API pour importer les caractéristiques des produits et préparer leurs descriptions.
 
-## Cinq projets à essayer
+## Six applications à essayer
 
-[**Lancer les cinq démos et l’atelier SQL en ligne ↗**](https://fode-kone.github.io/)
+[**Lancer les six applications et l’atelier SQL ↗**](https://fode-kone.github.io/#projects) · [Studio 3D](https://fode-kone.github.io/)
 
-Chaque démo fonctionne aussi hors ligne. Il suffit de télécharger le fichier `index.html` du dépôt et de l’ouvrir dans un navigateur. Les exemples utilisent des simulations ou des données fictives.
+Les démonstrations utilisent des simulations ou des données fictives. Le mode recruteur permet aussi de trouver les projets qui correspondent aux mots-clés d’une offre.
 
 | Projet | Question explorée | Outils |
 | --- | --- | --- |
 | [AeroPredict](https://github.com/fode-kone/AeroPredict) | Combien de fausses alertes accepter pour repérer davantage de moteurs en fin de vie simulée ? | Python, scikit-learn, WebGL |
+| [TicketLens](https://github.com/fode-kone/fode-kone.github.io/blob/main/ticket.html) | Comment orienter un ticket de support et expliquer le choix de l’équipe ? | JavaScript, classification bayésienne, NLP |
 | [DataFlow](https://github.com/fode-kone/DataFlow) | Quelles lignes d’un fichier de commandes peuvent entrer en base ? | Python, SQL, SQLite |
 | [NetGuard](https://github.com/fode-kone/NetGuard) | Comment suivre une interruption de service sur une carte réseau ? | JavaScript, SVG, Playwright |
 | [TalentMatch](https://github.com/fode-kone/TalentMatch) | Quelles compétences expliquent le classement d’une offre ? | Python, HTTP, SQLite |
 | [Commerce360](https://github.com/fode-kone/Commerce360) | Quelles références faut-il réapprovisionner en priorité ? | JavaScript, SVG, séries temporelles |
 
 [Code du portfolio](https://github.com/fode-kone/fode-kone.github.io) · Toulouse, France
-
