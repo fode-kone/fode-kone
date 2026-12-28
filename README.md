@@ -6,7 +6,7 @@ Chez IT World, j’ai développé et déployé un site e-commerce en PHP et MySQ
 
 ## Six applications à essayer
 
-[**Lancer les six applications et l’atelier SQL ↗**](https://fode-kone.github.io/#projects) · [Studio 3D](https://fode-kone.github.io/)
+[**Lancer les six applications et l’atelier SQL ↗**](https://fode-kone.github.io/projets.html) · [Studio 3D](https://fode-kone.github.io/laboratoire.html#studio3d) · [Mon histoire](https://fode-kone.github.io/histoire.html)
 
 Les démonstrations utilisent des simulations ou des données fictives. Le mode recruteur permet aussi de trouver les projets qui correspondent aux mots-clés d’une offre.
 
